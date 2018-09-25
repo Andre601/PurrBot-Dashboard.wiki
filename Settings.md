@@ -14,6 +14,6 @@ Allowed values are either RGB-colors seperated by a comma, or hexadecimal colorc
 The value needs to be prefixed by either `rgb:` or `hex:`.  
 So for example `rgb:255,0,0` or `hex:ff0000` for the color red.
 
-# Welcome image
+# Welcome Image
 The actual image of for the welcome message.  
 You can see a preview on the site, that will change with the selected image.
